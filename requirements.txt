@@ -1,0 +1,8 @@
+streamlit>=1.40,<2
+transformers>=4.48,<5
+torch>=2.5
+numpy>=1.26
+pandas>=2.2
+plotly>=5
+sentencepiece
+safetensors

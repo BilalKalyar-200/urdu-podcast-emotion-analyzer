@@ -1,0 +1,23 @@
+{
+  "kind": "mlp",
+  "classes": [
+    "sad",
+    "happy",
+    "disgust",
+    "surprise",
+    "fear",
+    "anger",
+    "contempt",
+    "sarcastic",
+    "neutral",
+    "excited",
+    "sympathetic",
+    "hopeful"
+  ],
+  "encoder": "FacebookAI/xlm-roberta-base",
+  "revision": "e73636d4f797dec63c3081bb6ed5c7b0bb3f2089",
+  "max_length": 128,
+  "training_text": "human_transcript",
+  "method": "focal_balanced",
+  "seed": 42
+}
